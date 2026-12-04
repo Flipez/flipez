@@ -2,7 +2,7 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [Flipez/blog.auch.cool](https://github.com/Flipez/blog.auch.cool) - personal webpage (4 days ago)
+- [Flipez/blog.auch.cool](https://github.com/Flipez/blog.auch.cool) - personal webpage (5 days ago)
 - [Flipez/infra](https://github.com/Flipez/infra) -  (3 weeks ago)
 - [Flipez/dotfiles](https://github.com/Flipez/dotfiles) -  (3 months ago)
 - [Flipez/rocket-lang](https://github.com/Flipez/rocket-lang) - Home of 🚀🇱🅰🆖 (or RocketLang, if you are more into letters) (3 months ago)
@@ -73,11 +73,11 @@
 
 #### 👯 Check out some of my recent followers
 
+- [asciiprod](https://github.com/asciiprod)
 - [austinsteel](https://github.com/austinsteel)
 - [AreasH](https://github.com/AreasH)
 - [ipqwery](https://github.com/ipqwery)
 - [digitalby](https://github.com/digitalby)
-- [roberthuge2](https://github.com/roberthuge2)
 
 #### 💬 Feedback
 
