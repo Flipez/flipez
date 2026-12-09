@@ -2,7 +2,6 @@
 
 #### 👷 Check out what I'm currently working on
 
-- [Flipez/lichess-rs](https://github.com/Flipez/lichess-rs) -  (today)
 - [Flipez/blog.auch.cool](https://github.com/Flipez/blog.auch.cool) - personal webpage (1 week ago)
 - [Flipez/infra](https://github.com/Flipez/infra) -  (4 weeks ago)
 - [Flipez/dotfiles](https://github.com/Flipez/dotfiles) -  (3 months ago)
@@ -11,11 +10,11 @@
 - [Flipez/hcloud-fs](https://github.com/Flipez/hcloud-fs) - A FUSE filesystem that mounts your Hetzner Cloud infrastructure as a directory tree. (8 months ago)
 - [Flipez/subtonic](https://github.com/Flipez/subtonic) - Terminal UI music player for Subsonic-compatible music servers. (8 months ago)
 - [Flipez/mvg-observatory](https://github.com/Flipez/mvg-observatory) - Tooling and Infrastructure for MVG Observatory (10 months ago)
+- [Flipez/mvg-scraper](https://github.com/Flipez/mvg-scraper) - MVG public transport network scraper (10 months ago)
 - [Flipez/mvg.observer](https://github.com/Flipez/mvg.observer) - Inoffizieller Abfahrtsmonitor für die U-Bahnen in München (10 months ago)
 
 #### 🌱 My latest projects
 
-- [Flipez/lichess-rs](https://github.com/Flipez/lichess-rs) - 
 - [Flipez/rocket-lang-core](https://github.com/Flipez/rocket-lang-core) - Core utils for rocket-lang and example rocket-lang planet implementation
 - [Flipez/infra](https://github.com/Flipez/infra) - 
 - [Flipez/hcloud-fs](https://github.com/Flipez/hcloud-fs) - A FUSE filesystem that mounts your Hetzner Cloud infrastructure as a directory tree.
@@ -25,6 +24,7 @@
 - [Flipez/go-uddf](https://github.com/Flipez/go-uddf) - 
 - [Flipez/nvim](https://github.com/Flipez/nvim) - 
 - [Flipez/dotfiles](https://github.com/Flipez/dotfiles) - 
+- [Flipez/mvg.observer](https://github.com/Flipez/mvg.observer) - Inoffizieller Abfahrtsmonitor für die U-Bahnen in München
 
 
 #### 🔭 Latest releases I've contributed to
