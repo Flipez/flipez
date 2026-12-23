@@ -61,7 +61,7 @@
 - [weppos/uddf-spec](https://github.com/weppos/uddf-spec) -  (6 months ago)
 - [tripplyons/pokeemerald-wasm](https://github.com/tripplyons/pokeemerald-wasm) - Pokemon Emerald in WebAssembly (6 months ago)
 - [starship/starship](https://github.com/starship/starship) - ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! (8 months ago)
-- [mediux-team/aura](https://github.com/mediux-team/aura) - A tool to use MediUX poster images for Media Server content (8 months ago)
+- [mediux-team/aura](https://github.com/mediux-team/aura) - A tool to use MediUX images for your Media Server items (8 months ago)
 - [liketrek/TREK](https://github.com/liketrek/TREK) - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in. (8 months ago)
 - [lvkv/whenfs](https://github.com/lvkv/whenfs) - A FUSE filesystem for your Google calendar (8 months ago)
 - [pranshuparmar/witr](https://github.com/pranshuparmar/witr) - Why is this running? Trace any process, port, container, or file back to what started it - CLI &#43; TUI.  (11 months ago)
